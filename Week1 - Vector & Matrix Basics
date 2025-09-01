@@ -1,0 +1,36 @@
+* Lý thuyết nhanh
+Vector = dãy số (hàng/cột), biểu diễn dữ liệu.
+Matrix = bảng số (2D), dùng để biến đổi dữ liệu.
+Matrix–Vector Multiplication (Ax = b) = cách áp trọng số lên dữ liệu (giống như layer trong neural net).
+
+* Code 
+import numpy as np
+
+# Tạo vector
+v = np.array([1, 2, 3])
+
+# Tạo matrix
+M = np.array([[1, 2, 3],
+              [4, 5, 6]])
+
+print("Vector v:", v)
+print("Matrix M:\n", M)
+
+# Nhân matrix với vector (M @ v)
+result = M @ v
+print("M @ v =", result)
+
+# Transpose (đổi hàng thành cột)
+print("Transpose M:\n", M.T)
+
+# Nhân matrix với matrix
+A = np.array([[1, 0],
+              [0, 1]])
+B = np.array([[2, 3],
+              [4, 5]])
+print("A @ B =\n", A @ B)
+
+* Note (notes/vectors_and_matrices.md)
+Vector: dữ liệu đơn chiều, ví dụ đặc trưng của một người (tuổi, cân nặng, chiều cao).
+Matrix: nhiều vector xếp cạnh nhau (tập dữ liệu).
+Nhân ma trận = biến đổi dữ liệu. Trong ML, W @ x = áp trọng số lên input.
