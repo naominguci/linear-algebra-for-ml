@@ -1,0 +1,20 @@
+Tuần 2 – Hệ phương trình tuyến tính
+Lý thuyết nhanh
+
+*Dạng: Ax = b (ma trận A nhân vector x = vector b).
+
+ML dùng nhiều: Linear regression chính là giải hệ tuyến tính.
+
+*Code
+import numpy as np
+
+# Hệ: 2x + y = 5 ;  x - y = 1
+A = np.array([[2, 1],
+              [1, -1]])
+b = np.array([5, 1])
+
+# Giải bằng numpy
+x = np.linalg.solve(A, b)
+print("Nghiệm hệ Ax=b:", x)
+
+
